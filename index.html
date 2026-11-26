@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ABDRAMAN IBNI ABDRAMAN — Data Science &amp; Développement Full-Stack</title>
+<meta name="description" content="Portfolio d’Abdraman Ibni Abdraman : étudiant en Master Data Science &amp; Big Data, développeur full-stack (Laravel, Angular, Python, Java).">
+<meta property="og:title" content="Abdraman Ibni Abdraman — Portfolio">
+<meta property="og:image" content="img/abdraman-1.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050505;--bg2:#0b0b0c;--card:rgba(255,255,255,.03);--bd:rgba(255,255,255,.08);--tx:#ececec;--mu:#9a9aa3;--ac:#3dd6c4;--ac2:#3dd6c4;--r:16px;box-sizing:border-box}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit;text-decoration:none}
+#bg{position:fixed;inset:0;z-index:-1;width:100%;height:100%}
+#bar{position:fixed;top:0;left:0;height:2px;width:0;background:var(--ac);z-index:100}
+#glow{position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(45,212,191,.12),transparent 65%);transform:translate(-50%,-50%);left:50%;top:30%}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;padding:calc(12px + env(safe-area-inset-top,0px)) 20px 12px;display:flex;justify-content:space-between;align-items:center;background:rgba(5,5,5,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:18px}.logo i{color:var(--ac);font-style:normal}
+.links{display:flex;gap:22px;font-size:14px;color:var(--mu)}
+.links a:hover{color:var(--ac)}
+@media(max-width:640px){.links{gap:12px;font-size:13px}.links .hm{display:none}}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:90px 0}
+.tag{color:var(--ac);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:clamp(1.8rem,4.5vw,2.6rem);margin-bottom:32px}
+.hero{min-height:100svh;display:flex;align-items:center;padding:110px 0 60px}
+.hero .wrap{display:grid;gap:40px;grid-template-columns:1.2fr .8fr;align-items:center}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.photo{order:-1;max-width:260px;margin:0 auto}}
+.hello{color:var(--ac);font-weight:600;margin-bottom:12px}
+.hero h1{font-size:clamp(2.4rem,7vw,4.4rem);margin-bottom:14px}
+.hero h1 span{color:var(--ac)}
+.typed{font-family:"Space Grotesk",sans-serif;font-size:clamp(1.1rem,3vw,1.5rem);color:var(--mu);min-height:1.8em}
+.typed b{color:var(--tx);font-weight:500}.cur{display:inline-block;width:2px;height:1.1em;background:var(--ac);margin-left:3px;vertical-align:-3px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.hero p.lead{color:var(--mu);max-width:54ch;margin:18px 0 26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;margin:0 10px 10px 0;transition:transform .25s,box-shadow .25s}
+.btn.p{background:var(--ac);color:#031210}
+.btn.o{border:1px solid var(--bd);background:var(--card)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(45,212,191,.18)}
+.photo{position:relative;aspect-ratio:3/4;border-radius:28px}
+.photo::before{content:"";position:absolute;inset:-1px;border-radius:29px;background:linear-gradient(160deg,var(--ac),transparent 55%);opacity:.9}
+.photo::after{content:"";position:absolute;inset:-26px;border-radius:50%;background:radial-gradient(circle,rgba(61,214,196,.14),transparent 65%);z-index:-1}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%;border-radius:28px;z-index:1;}
+@keyframes sp{to{transform:rotate(360deg)}}
+@keyframes fl{50%{transform:translateY(-6px)}}
+.badge{position:absolute;z-index:2;background:rgba(13,18,27,.88);backdrop-filter:blur(8px);border:1px solid var(--bd);border-radius:12px;padding:8px 12px;font-size:12px;font-weight:600;animation:fl 5s ease-in-out infinite}
+.badge.a{left:-14px;bottom:60px}.badge.b{right:-10px;top:40px;animation-delay:1.2s}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:40px}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:18px;text-align:center}
+.stat b{display:block;font:700 2.2rem "Space Grotesk",sans-serif;color:var(--ac)}.stat span{font-size:13px;color:var(--mu)}
+.about{display:grid;gap:40px;grid-template-columns:.7fr 1.3fr;align-items:center}
+@media(max-width:800px){.about{grid-template-columns:1fr}}
+.about .ph{border-radius:22px;overflow:hidden;border:1px solid var(--bd);aspect-ratio:3/4;max-width:340px}
+.about .ph img{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .8s}
+.about .ph:hover img{transform:scale(1.06)}
+.about p{color:var(--mu);margin:0 0 14px}.about p strong{color:var(--tx);font-weight:500}
+.marq{overflow:hidden;border-block:1px solid var(--bd);padding:18px 0;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mt{display:flex;gap:46px;width:max-content;animation:mq 28s linear infinite}
+.mt span{font:600 1.15rem "Space Grotesk",sans-serif;color:var(--mu);white-space:nowrap}.mt span:hover{color:var(--ac)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:24px;transition:border-color .3s,transform .15s;transform-style:preserve-3d;position:relative;overflow:hidden}
+.card:hover{border-color:rgba(45,212,191,.5)}
+.card::after{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgba(45,212,191,.12),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover::after{opacity:1}
+.card .n{font:700 .85rem "Space Grotesk",sans-serif;color:var(--ac);margin-bottom:10px}
+.card h3{font-size:1.2rem;margin-bottom:10px}.card p{color:var(--mu);font-size:15px;margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+.chips li{font-size:12px;padding:4px 10px;border-radius:99px;border:1px solid var(--bd);color:var(--mu)}
+.btn.s{padding:8px 14px;font-size:13px;margin:0 8px 0 0}.row{margin-top:16px}
+.ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.mc .ic{width:44px;height:44px;border-radius:10px;border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;color:var(--ac);margin-bottom:14px;background:rgba(61,214,196,.06)}
+.badge .ico{width:15px;height:15px;color:var(--ac);vertical-align:-3px;margin-right:6px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 14px;font-size:11.5px}
+.flow span{padding:3px 8px;border-radius:6px;background:rgba(255,255,255,.05);color:var(--tx)}.flow i{color:var(--ac);font-style:normal}
+.st{float:right;font:600 11px Inter,sans-serif;padding:3px 9px;border-radius:99px;border:1px solid var(--ac);color:var(--ac)}
+.sub{margin:54px 0 18px;font:600 1.05rem "Space Grotesk",sans-serif;color:var(--mu);letter-spacing:.02em}
+.intro{color:var(--mu);max-width:70ch;margin:-12px 0 30px}
+.mg{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.pg{grid-template-columns:repeat(auto-fit,minmax(380px,1fr))}@media(max-width:480px){.pg{grid-template-columns:1fr}}
+.cur2 h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:var(--ac);margin:0 0 12px}
+.sk h3{font-size:1rem;margin-bottom:14px}
+.bar{margin-bottom:12px}.bar div:first-child{display:flex;justify-content:space-between;font-size:13px;color:var(--mu);margin-bottom:5px}
+.bar .t{height:6px;border-radius:9px;background:rgba(255,255,255,.07);overflow:hidden}
+.bar .f{height:100%;width:0;border-radius:9px;background:var(--ac);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.tl{position:relative;padding-left:26px;border-left:2px solid var(--bd);margin-left:6px}
+.it{position:relative;margin-bottom:30px}
+.it::before{content:"";position:absolute;left:-34px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ac)}
+.it b{font:600 1.1rem "Space Grotesk",sans-serif;display:block}.it small{color:var(--ac);font-weight:600}.it p{color:var(--mu);margin:4px 0 0;font-size:15px}
+.contact{text-align:center}
+.contact .grid{max-width:760px;margin:0 auto 10px}
+.cc{display:block;text-align:left}.cc small{color:var(--mu);display:block}.cc b{font-weight:500;word-break:break-all}
+footer{text-align:center;color:var(--mu);font-size:13px;padding:30px 20px calc(30px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--bd)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+<symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></symbol>
+<symbol id="i-net" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+</defs></svg>
+<div id="bar"></div><div id="glow"></div><canvas id="bg"></canvas>
+<nav><a class="logo" href="#top">A<i>.</i>IA</a>
+<div class="links"><a href="#about">À propos</a><a href="#projets">Projets</a><a class="hm" href="#master">Master</a><a href="#skills">Compétences</a><a class="hm" href="#parcours">Parcours</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div>
+<div class="hello">Bonjour, je suis</div>
+<h1>Abdraman <span>Ibni Abdraman</span></h1>
+<div class="typed"><b id="ty"></b><span class="cur"></span></div>
+<p class="lead">Étudiant en Master Data Science &amp; Big Data à Casablanca. Je conçois des plateformes web, des pipelines de données et des systèmes d’agents IA, du prototype jusqu’au déploiement.</p>
+<a class="btn p" href="#projets">Voir mes projets →</a><a class="btn o" href="#contact">Me contacter</a><br><a class="btn o s" href="https://github.com/ibniabdraman62-sketch" target="_blank" rel="noopener">GitHub ↗</a><a class="btn o s" href="https://www.linkedin.com/search/results/people/?keywords=ABDRAMAN%20IBNI%20ABDRAMAN" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn o s" href="mailto:ibniabdraman62@gmail.com">Email</a>
+</div>
+<div class="photo"><img src="abdraman-1.jpg" alt="Portrait d’Abdraman Ibni Abdraman en toge de diplômé" width="900" height="1350"><div class="badge a"><svg class="ico"><use href="#i-cap"/></svg>FSTM · Licence IRM</div><div class="badge b"><svg class="ico"><use href="#i-chart"/></svg>Master DSBD</div></div>
+</div></header>
+
+<div class="wrap"><div class="stats rv">
+<div class="stat"><b data-n="6">0</b><span>dépôts GitHub</span></div>
+<div class="stat"><b data-n="6">0</b><span>agents IA orchestrés</span></div>
+<div class="stat"><b data-n="3">0</b><span>sociétés minières analysées</span></div>
+<div class="stat"><b data-n="1">0</b><span>PFE soutenu</span></div>
+</div></div>
+
+<section id="about"><div class="wrap about">
+<div class="ph rv"><img src="abdraman-2.jpg" alt="Abdraman Ibni Abdraman, diplômé de la FSTM Mohammedia" loading="lazy" width="800" height="1421"></div>
+<div class="rv"><div class="tag">À propos</div><h2>Du réseau à la donnée, avec une approche full-stack</h2>
+<p>Tchadien installé au Maroc pour mes études, j’ai suivi une <strong>Licence Informatique, Réseaux et Multimédia</strong> à la FST de Mohammedia (Université Hassan II de Casablanca), puis je prépare un <strong>Master Data Science &amp; Big Data</strong> à la FSBM.</p>
+<p>Mon projet de fin d’études, réalisé chez <strong>Soft Seven Art</strong>, portait sur une plateforme web intelligente de monitoring de sites avec alertes automatiques et supervision des domaines.</p>
+<p>J’aime relier le développement web, le machine learning et l’automatisation (n8n, agents LLM) pour construire des outils qui servent vraiment. Je suis aussi sur le parcours <strong>CCNA</strong> de Cisco NetAcad.</p>
+</div></div></section>
+
+<div class="marq"><div class="mt" id="mt"></div></div>
+
+<section id="projets"><div class="wrap"><div class="tag rv">Projets</div><h2 class="rv">Ce que j’ai construit</h2>
+<div class="grid">
+<article class="card rv"><div class="n">01 · PFE</div><h3>MonitorPro</h3><p>Plateforme web intelligente de monitoring de sites avec alertes automatiques et supervision des domaines, développée pendant mon stage chez Soft Seven Art à Casablanca. Soutenue le 24 juin 2026.</p><div class="flow"><span>Monitoring</span><i>→</i><span>Alertes automatiques</span><i>→</i><span>Supervision des domaines</span></div><ul class="chips"><li>Laravel 10</li><li>PHP 8.3</li><li>MySQL</li></ul><div class="row"><a class="btn o s" href="https://github.com/ibniabdraman62-sketch/monitoring-app" target="_blank" rel="noopener">Code GitHub ↗</a></div></article>
+<article class="card rv"><div class="n">02 · Data &amp; MLOps</div><h3>Intelligence de marché — Bourse de Casablanca</h3><p>Analyse du secteur minier marocain (Managem, SMI, Compagnie Minière de Touissit) : pipeline de données, classification de direction à J+5/J+10, score de risque basé sur la volatilité et RAG sur les rapports annuels.</p><div class="flow"><span>Données</span><i>→</i><span>Modèles ML</span><i>→</i><span>API FastAPI / MLflow</span><i>→</i><span>RAG rapports annuels</span></div><ul class="chips"><li>Python</li><li>FastAPI</li><li>MLflow</li><li>Docker</li><li>RAG</li></ul></article>
+<article class="card rv"><div class="n">03 · IA multi-agents</div><h3>Pipeline de compression d’images</h3><p>Six agents en Chain of Responsibility : extraction de caractéristiques, scoring par règles, recommandation par LLM Gemini avec Circuit Breaker, compression multi-formats, évaluation PSNR/SSIM et rapport. Piloté via n8n et un bot Telegram.</p><div class="flow"><span>Extraction</span><i>→</i><span>Scoring</span><i>→</i><span>LLM Gemini</span><i>→</i><span>Compression</span><i>→</i><span>PSNR / SSIM</span><i>→</i><span>Rapport</span></div><ul class="chips"><li>Python</li><li>Gemini</li><li>n8n</li><li>Telegram</li></ul><div class="row"><a class="btn o s" href="https://github.com/ibniabdraman62-sketch/projet_compression" target="_blank" rel="noopener">Code GitHub ↗</a><a class="btn o s" href="https://github.com/ibniabdraman62-sketch/projet_tdm_compression_images" target="_blank" rel="noopener">Notebook ↗</a></div></article>
+<article class="card rv"><div class="n">04 · Automatisation</div><h3>Agent de tri d’e-mails</h3><p>Workflow n8n qui lit Gmail, analyse chaque message par IA (OpenRouter), journalise dans Google Sheets, génère une synthèse vocale et l’envoie en message vocal sur Telegram.</p><ul class="chips"><li>n8n</li><li>OpenRouter</li><li>Google TTS</li><li>Telegram</li></ul></article>
+</div>
+<div class="sub rv">Projets du Master Data Science &amp; Big Data</div>
+<div class="grid">
+<article class="card rv"><div class="n">05 · Big Data<span class="st">À venir</span></div><h3>Projet final Big Data</h3><p>Projet de synthèse du module Big Data et systèmes distribués. Présentation détaillée à venir.</p><ul class="chips"><li>Big Data</li><li>Systèmes distribués</li></ul></article>
+<article class="card rv"><div class="n">06 · Big Data<span class="st">En cours</span></div><h3>Projet Apache Spark</h3><p>Projet de traitement de données distribué avec Apache Spark, réalisé dans le cadre du Master. Détails à venir.</p><ul class="chips"><li>Apache Spark</li><li>Big Data</li></ul></article>
+<article class="card rv"><div class="n">07 · Machine Learning</div><h3>Projet Machine Learning avec Python</h3><p>Projet de machine learning en Python réalisé dans le cadre du module Python avancé pour la data science. Détails à venir.</p><ul class="chips"><li>Python</li><li>Machine Learning</li></ul></article>
+<article class="card rv"><div class="n">08 · Cloud</div><h3>Projet Cloud Computing &amp; DevOps</h3><p>Projet du module Cloud Computing et DevOps : déploiement et automatisation de services. Détails à venir.</p><ul class="chips"><li>Cloud Computing</li><li>DevOps</li></ul></article>
+<article class="card rv"><div class="n">09 · Sécurité</div><h3>Sécurité des données &amp; Blockchain</h3><p>Projet du module Sécurité des systèmes d’information, approche par la Blockchain. Détails à venir.</p><ul class="chips"><li>Blockchain</li><li>Sécurité des données</li></ul></article>
+</div></div></section>
+
+<section id="master"><div class="wrap"><div class="tag rv">Formation</div><h2 class="rv">Master Data Science &amp; Big Data</h2>
+<p class="intro rv">FSBM, Université Hassan II de Casablanca. Une formation de haut niveau pour concevoir, développer et déployer des solutions fondées sur l’intelligence artificielle, le machine learning, le cloud computing et les technologies de données massives.</p>
+<div class="grid mg">
+<article class="card mc rv"><div class="ic"><svg class="ico"><use href="#i-db"/></svg></div><h3>Big Data &amp; systèmes distribués</h3><p>Traitement et stockage de données massives, architectures distribuées.</p><ul class="chips"><li>Big Data</li><li>Hadoop</li><li>Apache Spark</li></ul></article>
+<article class="card mc rv"><div class="ic"><svg class="ico"><use href="#i-cloud"/></svg></div><h3>Cloud Computing &amp; DevOps</h3><p>Architectures cloud, virtualisation, déploiement et automatisation de services.</p><ul class="chips"><li>Cloud</li><li>DevOps</li><li>Virtualisation</li></ul></article>
+<article class="card mc rv"><div class="ic"><svg class="ico"><use href="#i-shield"/></svg></div><h3>Sécurité des systèmes d’information</h3><p>Sécurité des données par la Blockchain et l’IA.</p><ul class="chips"><li>Blockchain</li><li>Sécurité des données</li></ul></article>
+<article class="card mc rv"><div class="ic"><svg class="ico"><use href="#i-code"/></svg></div><h3>Python avancé pour la data science</h3><p>Manipulation, analyse et visualisation de données.</p><ul class="chips"><li>Python</li><li>Pandas</li><li>Matplotlib</li></ul></article>
+<article class="card mc rv"><div class="ic"><svg class="ico"><use href="#i-cpu"/></svg></div><h3>Machine Learning</h3><p>Apprentissage supervisé et non supervisé, évaluation de modèles.</p><ul class="chips"><li>Machine Learning</li></ul></article>
+<article class="card mc rv"><div class="ic"><svg class="ico"><use href="#i-net"/></svg></div><h3>Deep Learning</h3><p>Réseaux de neurones profonds avec TensorFlow.</p><ul class="chips"><li>TensorFlow</li></ul></article>
+<article class="card mc rv"><div class="ic"><svg class="ico"><use href="#i-clock"/></svg></div><h3>Scheduling</h3><p>Ordonnancement et planification de tâches et de ressources.</p><ul class="chips"><li>Ordonnancement</li></ul></article>
+<article class="card mc rv"><div class="ic"><svg class="ico"><use href="#i-chart"/></svg></div><h3>Statistique &amp; probabilités</h3><p>Statistique avancée, analyse de données multidimensionnelle, modèles probabilistes et processus stochastiques.</p><ul class="chips"><li>Statistique avancée</li><li>Processus stochastiques</li></ul></article>
+</div>
+<div class="sub rv">Programme complet</div>
+<div class="grid pg">
+<div class="card cur2 rv"><h3>Modules fondamentaux</h3><ul class="chips"><li>Modèles probabilistes et processus stochastiques</li><li>Microservices Oriented Architecture</li><li>Épistémologie des sciences des données et du Big Data</li><li>Statistique avancée et analyse multidimensionnelle</li><li>Python avancé pour Data Science</li><li>Big Data &amp; systèmes distribués</li><li>Cloud Computing &amp; DevOps</li><li>Sécurité des SI : Blockchain et IA</li><li>Gestion de projets IA / Bio-informatique</li><li>Anglais</li></ul></div>
+<div class="card cur2 rv"><h3>Modules avancés et PFE</h3><ul class="chips"><li>Algorithmes d’optimisation</li><li>JEE &amp; frameworks</li><li>Machine Learning</li><li>Data Engineering</li><li>MLOps &amp; DataOps</li><li>Méthodologie de la recherche scientifique</li><li>Culture entrepreneuriale et communication</li><li>PFE</li></ul></div>
+<div class="card cur2 rv"><h3>Parcours Big Data</h3><ul class="chips"><li>Architectures de données avancées</li><li>IoT et Big Data</li><li>Traitement de données en temps réel</li><li>Data Analytics</li></ul></div>
+<div class="card cur2 rv"><h3>Parcours Data Science</h3><ul class="chips"><li>Deep &amp; Reinforcement Learning</li><li>NLP &amp; Computer Vision</li><li>IA générative et agentique</li></ul></div>
+</div>
+<div class="sub rv">Métiers visés par la formation</div>
+<ul class="chips rv"><li>Data Scientist</li><li>Data Engineer</li><li>Machine Learning Engineer</li><li>AI Engineer</li><li>Data Analyst</li><li>BI Analyst</li><li>Architecte Big Data</li><li>Consultant IA</li><li>Chef de projet Data</li></ul>
+</div></section>
+
+<section id="skills"><div class="wrap"><div class="tag rv">Compétences</div><h2 class="rv">Ma boîte à outils</h2>
+<div class="grid">
+<div class="card sk rv"><h3>Développement</h3>
+<div class="bar"><div><span>Laravel / PHP</span></div><div class="t"><div class="f" data-w="88"></div></div></div>
+<div class="bar"><div><span>Python</span></div><div class="t"><div class="f" data-w="85"></div></div></div>
+<div class="bar"><div><span>Angular</span></div><div class="t"><div class="f" data-w="75"></div></div></div>
+<div class="bar"><div><span>Java</span></div><div class="t"><div class="f" data-w="72"></div></div></div>
+<div class="bar"><div><span>MySQL</span></div><div class="t"><div class="f" data-w="85"></div></div></div></div>
+<div class="card sk rv"><h3>Data, IA &amp; automatisation</h3><ul class="chips"><li>Pandas</li><li>Matplotlib</li><li>TensorFlow</li><li>Apache Spark</li><li>Hadoop</li><li>FastAPI</li><li>MLflow</li><li>RAG</li><li>Agents LLM</li><li>n8n</li><li>Gemini</li><li>OpenRouter</li><li>PSNR / SSIM</li></ul></div>
+<div class="card sk rv"><h3>Infra &amp; réseaux</h3><ul class="chips"><li>Docker</li><li>VMware</li><li>Cloud</li><li>DevOps</li><li>Blockchain</li><li>Linux</li><li>Cisco CCNA (NetAcad)</li><li>Sécurité réseau</li></ul></div>
+</div></div></section>
+
+<section id="parcours"><div class="wrap"><div class="tag rv">Parcours</div><h2 class="rv">Formation &amp; expérience</h2>
+<div class="tl">
+<div class="it rv"><small>2026 — 2027</small><b>Master Data Science &amp; Big Data (DSBD)</b><p>FSBM, Université Hassan II de Casablanca · Big Data, Cloud Computing, sécurité des données, Python avancé, machine learning, deep learning (TensorFlow), scheduling.</p></div>
+<div class="it rv"><small>2026</small><b>Stage de fin d’études — Soft Seven Art</b><p>Développement de MonitorPro, plateforme de monitoring web (Laravel, MySQL).</p></div>
+<div class="it rv"><small>Licence</small><b>Informatique, Réseaux et Multimédia (IRM)</b><p>Faculté des Sciences et Techniques de Mohammedia, Université Hassan II de Casablanca</p></div>
+<div class="it rv"><small>Certification</small><b>Cisco Networking Academy</b><p>Parcours CCNA : réseaux et sécurité.</p></div>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap"><div class="tag rv">Contact</div><h2 class="rv">Travaillons ensemble</h2>
+<p class="rv" style="color:var(--mu);max-width:56ch;margin:-12px auto 28px">Je suis ouvert aux stages, aux projets et aux opportunités en data et développement.</p>
+<div class="grid">
+<a class="card cc rv" href="mailto:ibniabdraman62@gmail.com"><small>Email</small><b>ibniabdraman62@gmail.com</b></a>
+<a class="card cc rv" href="tel:+212722739679"><small>Téléphone</small><b>+212 722 739 679</b></a>
+<a class="card cc rv" href="https://github.com/ibniabdraman62-sketch" target="_blank" rel="noopener"><small>GitHub</small><b>ibniabdraman62-sketch</b></a>
+<a class="card cc rv" href="https://www.linkedin.com/search/results/people/?keywords=ABDRAMAN%20IBNI%20ABDRAMAN" target="_blank" rel="noopener"><small>LinkedIn</small><b>Abdraman Ibni Abdraman</b></a>
+</div><p class="rv" style="margin-top:22px"><a class="btn p" href="https://github.com/ibniabdraman62-sketch?tab=repositories" target="_blank" rel="noopener">Voir tous mes dépôts GitHub ↗</a></p></div></section>
+
+<footer>© 2026 Abdraman Ibni Abdraman · Casablanca, Maroc</footer>
+
+<script>
+(function(){
+var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+// marquee
+var tech=["Laravel","Angular","Python","Java","MySQL","Pandas","TensorFlow","Apache Spark","Hadoop","FastAPI","MLflow","Docker","n8n","RAG","Gemini","Cisco CCNA","VMware","Linux"];
+var mt=document.getElementById("mt");mt.innerHTML=tech.concat(tech).map(function(t){return"<span>"+t+"</span>"}).join("");
+// typing
+var roles=["Data Scientist en formation","Développeur full-stack","Ingénieur MLOps &amp; agents IA","Passionné de réseaux &amp; automatisation"],ri=0,ci=0,del=false,ty=document.getElementById("ty");
+var tmp=document.createElement("div");roles=roles.map(function(r){tmp.innerHTML=r;return tmp.textContent});
+function tick(){var r=roles[ri];ty.textContent=r.slice(0,ci);
+ if(!del&&ci<r.length){ci++;setTimeout(tick,70)}else if(!del){del=true;setTimeout(tick,1500)}
+ else if(ci>0){ci--;setTimeout(tick,35)}else{del=false;ri=(ri+1)%roles.length;setTimeout(tick,300)}}
+if(rm){ty.textContent=roles[0]}else tick();
+// reveal + counters + bars
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;el.classList.add("in");
+ el.querySelectorAll("[data-n]").forEach(count);el.querySelectorAll("[data-w]").forEach(function(b){b.style.width=b.dataset.w+"%"});io.unobserve(el)})},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(el,i){el.style.transitionDelay=(i%4)*70+"ms";io.observe(el)});
+function count(el){var n=+el.dataset.n,s=null;function st(t){if(!s)s=t;var p=Math.min((t-s)/1200,1);el.textContent=Math.round(n*p);if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st)}
+// scroll bar
+var bar=document.getElementById("bar");addEventListener("scroll",function(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+// glow + card spotlight/tilt
+var glow=document.getElementById("glow");
+addEventListener("pointermove",function(e){glow.style.left=e.clientX+"px";glow.style.top=e.clientY+"px"},{passive:true});
+document.querySelectorAll(".card").forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;c.style.setProperty("--mx",x+"px");c.style.setProperty("--my",y+"px");
+ if(!rm&&e.pointerType==="mouse"){c.style.transform="perspective(700px) rotateX("+((y/r.height-.5)*-5)+"deg) rotateY("+((x/r.width-.5)*5)+"deg)"}});
+ c.addEventListener("pointerleave",function(){c.style.transform=""})});
+// particle network
+var cv=document.getElementById("bg"),cx=cv.getContext("2d"),P=[],W,H,dpr=Math.min(devicePixelRatio||1,2);
+function size(){W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);var n=Math.min(70,Math.floor(W*H/18000));P=[];for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3})}
+size();addEventListener("resize",size);
+function draw(){cx.clearRect(0,0,W,H);for(var i=0;i<P.length;i++){var a=P[i];a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;
+ cx.fillStyle="rgba(61,214,196,.55)";cx.beginPath();cx.arc(a.x,a.y,1.6,0,6.28);cx.fill();
+ for(var j=i+1;j<P.length;j++){var b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){cx.strokeStyle="rgba(150,160,170,"+(0.18*(1-d/130))+")";cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}}
+ requestAnimationFrame(draw)}
+if(!rm)draw();
+})();
+</script>
+</body>
+</html>
