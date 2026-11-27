@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Abdraman Ibni Abdraman — Data Science &amp; Développement Full-Stack</title>
+<title>ABDRAMAN DJOKO</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="Portfolio d’Abdraman Ibni Abdraman : étudiant en Master Data Science &amp; Big Data, développeur full-stack (Laravel, Angular, Python, Java).">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abdramandjoko.vercel.app/">
@@ -57,7 +61,7 @@ h2{font-size:clamp(1.8rem,4.5vw,2.6rem);margin-bottom:32px}
 .hero .wrap{display:grid;gap:40px;grid-template-columns:1.2fr .8fr;align-items:center}
 @media(max-width:800px){.hero .wrap{grid-template-columns:1fr}}
 .hello{color:var(--ac);font-weight:600;margin-bottom:12px}
-.hero h1{font-size:clamp(2.4rem,7vw,4.4rem);margin-bottom:14px}
+.hero h1{font-size:clamp(2.2rem,5.2vw,3.6rem);margin-bottom:14px}
 .hero h1 span{color:var(--ac)}
 .typed{font-family:"Space Grotesk",sans-serif;font-size:clamp(1.1rem,3vw,1.5rem);color:var(--mu);min-height:1.8em}
 .typed b{color:var(--tx);font-weight:500}.cur{display:inline-block;width:2px;height:1.1em;background:var(--ac);margin-left:3px;vertical-align:-3px;animation:bl 1s steps(1) infinite}
@@ -131,16 +135,19 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:30px 20px calc(3
  .hero{min-height:auto;padding:92px 0 40px}
  .hero .wrap>div:first-child{text-align:center}
  .hero p.lead{margin-left:auto;margin-right:auto;font-size:15px}
- .hero h1{font-size:clamp(2rem,9vw,2.6rem)}
- .typed{font-size:1.05rem}
- .photo{order:-1;width:min(230px,62vw);aspect-ratio:1/1;max-width:none;margin:0 auto 6px;border-radius:50%}
- .photo::before,.photo::after{border-radius:50%}
- .photo img{border-radius:50%;object-position:center 20%}
+.hero h1{font-size:clamp(1.7rem,8vw,2.4rem)}
+.typed{font-size:1.05rem}
+ .photo{order:-1;width:min(240px,66vw);aspect-ratio:2/3;margin:0 auto 14px;border-radius:26px}
+.photo::before,.photo::after{border-radius:28px}
+.photo::after{animation:none;background:linear-gradient(150deg,var(--ac),var(--ac2))}
+.photo::before{animation:pl 3s ease-in-out infinite}
+@keyframes pl{50%{opacity:.2}}
+.photo img{border-radius:26px;object-position:center top}
  .badge.b{display:none}
  .badge.a{left:50%;right:auto;bottom:-14px;transform:translateX(-50%);animation:none;white-space:nowrap}
  .stats{grid-template-columns:repeat(2,1fr);margin-top:28px}
- .about .ph{max-width:260px;margin:0 auto;aspect-ratio:4/5}
- .about{gap:26px;text-align:left}
+.about .ph{width:min(280px,100%);max-width:none;margin:0 auto;aspect-ratio:3/4}
+.about{gap:26px;text-align:left}
  h2{margin-bottom:22px}
  .card{padding:20px}
  .tl{margin-left:2px}
@@ -173,13 +180,13 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:30px 20px calc(3
 <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
 </defs></svg>
 <div id="bar"></div><div id="glow"></div><canvas id="bg"></canvas>
-<nav><a class="logo" href="#top">A<i>.</i>IA</a>
+<nav><a class="logo" href="#top">Djoko<i>.</i></a>
 <div class="links"><a href="#about">À propos</a><a href="#projets">Projets</a><a class="hm" href="#master">Master</a><a href="#skills">Compétences</a><a class="hm" href="#parcours">Parcours</a><a href="#contact">Contact</a></div><button class="th" id="th" type="button" aria-label="Changer de thème"><svg class="ico mn"><use href="#i-moon"/></svg><svg class="ico sn"><use href="#i-sun"/></svg></button></nav>
 
 <header class="hero" id="top"><div class="wrap">
 <div>
 <div class="hello">Bonjour, je suis</div>
-<h1>Abdraman <span>Ibni Abdraman</span></h1>
+<h1>ABDRAMAN<br><span>IBNI ABDRAMAN</span></h1>
 <div class="typed"><b id="ty"></b><span class="cur"></span></div>
 <p class="lead">Étudiant en Master Data Science &amp; Big Data à Casablanca. Je conçois des plateformes web, des pipelines de données et des systèmes d’agents IA, du prototype jusqu’au déploiement.</p>
 <a class="btn p" href="#projets">Voir mes projets →</a><a class="btn o" href="#contact">Me contacter</a><br><a class="btn o s" href="https://github.com/ibniabdraman62-sketch" target="_blank" rel="noopener">GitHub ↗</a><a class="btn o s" href="https://www.linkedin.com/in/abdraman-ibni-abdraman-05308b332" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn o s" href="mailto:ibniabdraman62@gmail.com">Email</a>
@@ -195,7 +202,7 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:30px 20px calc(3
 </div></div>
 
 <section id="about"><div class="wrap about">
-<div class="ph rv"><img src="abdraman-2.jpg" alt="Abdraman Ibni Abdraman, diplômé de la FSTM Mohammedia" loading="lazy" width="800" height="1421"></div>
+<div class="ph rv"><img src="abdraman-2.jpg" alt="Abdraman Ibni Abdraman, diplômé de la FSTM Mohammedia"  width="800" height="1421"></div>
 <div class="rv"><div class="tag">À propos</div><h2>Du réseau à la donnée, avec une approche full-stack</h2>
 <p>Tchadien installé au Maroc pour mes études, j’ai suivi une <strong>Licence Informatique, Réseaux et Multimédia</strong> à la FST de Mohammedia (Université Hassan II de Casablanca), puis je prépare un <strong>Master Data Science &amp; Big Data</strong> à la FSBM.</p>
 <p>Mon projet de fin d’études, réalisé chez <strong>Soft Seven Art</strong>, portait sur une plateforme web intelligente de monitoring de sites avec alertes automatiques et supervision des domaines.</p>
